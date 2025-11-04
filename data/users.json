@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "username": "Prathyusha_MLHC",
+    "password": "MLHC@2025",
+    "role": "Facility Manager",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "username": "Achyuth_MLHC",
+    "password": "MLHC@2025",
+    "role": "Finance Team",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "username": "Bhargav_MLHC",
+    "password": "MLHC@2025",
+    "role": "HR",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "username": "Vijendra_MLHC",
+    "password": "MLHC@2025",
+    "role": "Clinical Staff",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "updatedAt": "2025-01-01T00:00:00.000Z"
+  }
+]
+
+

@@ -71,7 +71,7 @@ Login endpoint to authenticate users.
   "data": {
     "id": 1,
     "username": "Prathyusha_MLHC",
-    "role": "Facility Manager",
+    "role": "admin",
     "createdAt": "2025-01-01T00:00:00.000Z",
     "updatedAt": "2025-01-01T00:00:00.000Z"
   }
@@ -109,7 +109,7 @@ Get all users.
     {
       "id": 1,
       "username": "Prathyusha_MLHC",
-      "role": "Facility Manager",
+      "role": "admin",
       "createdAt": "2025-01-01T00:00:00.000Z",
       "updatedAt": "2025-01-01T00:00:00.000Z"
     }
@@ -190,5 +190,3 @@ const login = async (username, password) => {
   }
 };
 ```
-
-
